@@ -21,5 +21,4 @@ and app source are maintained separately.
 
 ---
 
-*Final-year project — dist0rted777, Mechanical and Mechatronics
-Engineering, the university.*
+*Final-year engineering project.*
